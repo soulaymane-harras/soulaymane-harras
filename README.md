@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Soulaymane 👋
 
-<!--
-**soulaymane-harras/soulaymane-harras** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Engineering student at **UPC (FIB)** in Barcelona, interested in low-level systems, data structures, and API integrations.
 
-Here are some ideas to get you started:
+### 🛠️ Tech Stack & Tools
+- **Languages:** C++, MIPS32 Assembly
+- **Environment:** Linux (WSL), VS Code
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🧠 Current Focus
+- Building strong foundations in C++, data structures, and low-level computer architecture.
+- Experimenting with API integrations and small automation scripts.
+
+### 📫 Connect with me
+- **LinkedIn:** [https://www.linkedin.com/in/soulaymane-harras-ahmimed](https://www.linkedin.com/in/soulaymane-harras-ahmimed)
